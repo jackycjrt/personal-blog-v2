@@ -1,4 +1,4 @@
-baseURL = "https://jackycjrt.github.io/personal-blog-v2/"
+baseURL = "https://blog.jackbird.top/"
 locale = "zh-CN"
 defaultContentLanguage = "zh-cn"
 hasCJKLanguage = true
